@@ -1,0 +1,21 @@
+{
+  "proposed": {
+    "task": "B",
+    "model": "Proposed",
+    "train_samples": 9000,
+    "val_samples": 1000,
+    "train_time": 102.08364295959473,
+    "val_metrics": {
+      "accuracy": 0.885,
+      "macro_f1": 0.10844294520215504,
+      "attention_weights": {
+        "mean_tfidf_weight": 0.3086273968219757,
+        "mean_codebert_weight": 0.6913725733757019
+      }
+    },
+    "attention_analysis": {
+      "mean_tfidf_weight": 0.3086273968219757,
+      "mean_codebert_weight": 0.6913725733757019
+    }
+  }
+}
